@@ -1,0 +1,24 @@
+{
+  "name": "jsaqa_3_3",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Gomaz A",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --runInBand",
+    "cucumber": "cucumber-js",
+    "cuc": "cucumber-js --tags = @only"
+  },
+  "dependencies": {
+    "cucumber": "^6.0.7",
+    "jest": "^27.3.1",
+    "jest-puppeteer": "^6.0.0",
+    "puppeteer": "^13.3.2"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "chai": "^6.2.2"
+  }
+}
